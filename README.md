@@ -1,32 +1,28 @@
 <div align="center">
-  
-  ### Hi there 👋   
+
+# Hey, I'm Abdallah 👋
+
+**I build the stuff you only notice when it breaks. So ideally, you never notice me.**
+
+[![Website](https://img.shields.io/badge/abis.dev-white?style=flat-square&logo=googlechrome&logoColor=black)](https://abis.dev)
+[![Gmail Badge](https://img.shields.io/badge/-abis.abdallah@gmail.com-white?style=flat-square&logo=Gmail&logoColor=red)](mailto:abis.abdallah@gmail.com)
+[![Linkedin Badge](https://img.shields.io/badge/-Abdallah_Abis-white?style=flat-square&logo=Linkedin&logoColor=blue)](https://www.linkedin.com/in/abdallah-abis/)
+[![Twitter Badge](https://img.shields.io/badge/-@Dev__Abis-white?style=flat-square&logo=X&logoColor=black)](https://twitter.com/Dev_abis)
+
 </div>
 
-<div align="center">
-  
-  [![Gmail Badge](http://img.shields.io/badge/-Abis.abdallah@gmail.com-white?style=flat-square&logo=Gmail&logoColor=red&link=mailto:Abis.abdallah@gmail.com)](mailto:Abis.abdallah@gmail.com)
-  [![Linkedin Badge](http://img.shields.io/badge/-Connect_with_Abdallah_Abis-white?style=flat-square&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/abdallah-abis/)](https://www.linkedin.com/in/abdallah-abis/)
-  [![Twitter Badge](http://img.shields.io/badge/-follow_me_@Dev__Abis-white?style=flat-square&logo=Twitter&logoColor=blue&link=https://twitter.com/Dev_abis)](https://twitter.com/Dev_abis)
-  
-</div>
+## The short version
 
-<div align="center">
-  
-  ![Abdallah Abis's github stats](https://github-readme-stats.vercel.app/api?username=AbdallahAbis&count_private=true&show_icons=true&theme=dark)
-  
-</div>
-<!--
-**AbdallahAbis/AbdallahAbis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught dev at **Touchless**. My job is basically making sure data gets from
+point A to point B without anyone noticing — pipelines, background jobs, and
+edge logic with enough fallbacks that future-me doesn't get paged.
 
-Here are some ideas to get you started:
+- 🔭 Mostly living in TypeScript and Cloudflare's ecosystem these days
+- 🧪 I write tests like I don't trust myself. Because I don't.
+- ✍️ I name variables like the next person reading them knows where I live
+- 🦉 Night owl — my best commits happen when the rest of the timezone is asleep
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun facts
+
+- Went from zero coding background to six figures on Upwork in under two years, mostly powered by curiosity and an unhealthy relationship with documentation
+- I take photos of buildings and streets and pretend it's a hobby, not just an excuse to walk around at night
