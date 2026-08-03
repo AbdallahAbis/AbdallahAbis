@@ -5,8 +5,8 @@
 **I build the stuff you only notice when it breaks. So ideally, you never notice me.**
 
 [![Website](https://img.shields.io/badge/abis.dev-white?style=flat-square&logo=googlechrome&logoColor=black)](https://abis.dev)
-[![Gmail Badge](https://img.shields.io/badge/-abis.abdallah@gmail.com-white?style=flat-square&logo=Gmail&logoColor=red)](mailto:contact@abis.dev)
-[![Linkedin Badge](https://img.shields.io/badge/-Abdallah_Abis-white?style=flat-square&logo=Linkedin&logoColor=blue)](https://www.linkedin.com/in/abdallah-abis/)
+[![Gmail Badge](https://img.shields.io/badge/-contact@abis.dev-white?style=flat-square&logo=mail.ru&logoColor=red)](mailto:contact@abis.dev)
+[![Linkedin Badge](https://img.shields.io/badge/-Abdallah_Abis-white?style=flat-square&logo=linkedin&logoColor=blue)](https://www.linkedin.com/in/abdallah-abis/)
 [![Twitter Badge](https://img.shields.io/badge/-@Dev__Abis-white?style=flat-square&logo=X&logoColor=black)](https://twitter.com/Dev_abis)
 
 </div>
