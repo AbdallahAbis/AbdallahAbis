@@ -2,7 +2,7 @@
 
 # Hey, I'm Abdallah 👋
 
-**I build the stuff you only notice when it breaks. So ideally, you never notice me.**
+**I build the parts of a product you shouldn't have to think about, from APIs and integrations to data pipelines and migrations, and take on frontend work when a feature needs it. So ideally, you never notice me.**
 
 [![Website](https://img.shields.io/badge/abis.dev-white?style=flat-square&logo=googlechrome&logoColor=black)](https://abis.dev)
 [![Gmail Badge](https://img.shields.io/badge/-contact@abis.dev-white?style=flat-square&logo=mail.ru&logoColor=red)](mailto:contact@abis.dev)
@@ -13,9 +13,11 @@
 
 ## The short version
 
-Self-taught dev at **Touchless**. My job is basically making sure data gets from
-point A to point B without anyone noticing; pipelines, background jobs, and
-edge logic with enough fallbacks that future-me doesn't get paged.
+Self-taught engineer. From 2021 to 2026 I worked at Touchless Inc. on dealer
+websites and the inventory and content systems behind them. My job there was
+basically making sure data got from point A to point B without anyone noticing,
+with pipelines, background jobs and edge logic built with enough fallbacks that
+future-me didn't get paged.
 
 - 🔭 Mostly living in TypeScript and Cloudflare's ecosystem these days
 - 🧪 I write tests like I don't trust myself. Because I don't.
@@ -24,5 +26,4 @@ edge logic with enough fallbacks that future-me doesn't get paged.
 
 ## Fun facts
 
-- Went from zero coding background to six figures on Upwork in under two years, mostly powered by curiosity and an unhealthy relationship with documentation
-- I take photos of buildings and streets and pretend it's a hobby, not just an excuse to walk around
+- I photograph street life on my travels and pretend it's a hobby, not just an excuse to walk around
